@@ -1,0 +1,1 @@
+cmd_/home/alientek/drive_learn/1_hello_world/Module.symvers := sed 's/\.ko$$/\.o/' /home/alientek/drive_learn/1_hello_world/modules.order | scripts/mod/modpost     -o /home/alientek/drive_learn/1_hello_world/Module.symvers -e    -T -
