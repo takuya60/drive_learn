@@ -1,4 +1,4 @@
-obj-m += helloworld.o
+obj-m += param.o
 KDIR:=/home/alientek/ATOMPI--CA1/ATOMPI-CA1_SDK_v1.2/kernel
 PWD?=$(shell pwd)
 all:
